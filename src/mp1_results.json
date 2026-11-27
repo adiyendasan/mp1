@@ -1,0 +1,722 @@
+[
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j01",
+    "raw_response": "```json\n{\n  \"company\": \"Acme Corp\",\n  \"role\": \"Senior Software Engineer\",\n  \"years_experience_required\": \"5+\"\n}\n```",
+    "parsed": {
+      "company": "Acme Corp",
+      "role": "Senior Software Engineer",
+      "years_experience_required": "5+"
+    },
+    "input_tokens": 67,
+    "output_tokens": 35,
+    "cost_usd": 3.1049999999999996e-05,
+    "latency_s": 1.893750768000018,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j02",
+    "raw_response": "```json\n{\n  \"company\": \"Northwind Ltd.\",\n  \"role\": \"Data Analyst\",\n  \"years_experience_required\": 2\n}\n```",
+    "parsed": {
+      "company": "Northwind Ltd.",
+      "role": "Data Analyst",
+      "years_experience_required": 2
+    },
+    "input_tokens": 67,
+    "output_tokens": 33,
+    "cost_usd": 2.985e-05,
+    "latency_s": 1.3658391680000932,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j03",
+    "raw_response": "```json\n{\n  \"company\": \"Globex International\",\n  \"role\": \"Product Manager - Growth\",\n  \"years_experience_required\": 4\n}\n```",
+    "parsed": {
+      "company": "Globex International",
+      "role": "Product Manager - Growth",
+      "years_experience_required": 4
+    },
+    "input_tokens": 72,
+    "output_tokens": 35,
+    "cost_usd": 3.18e-05,
+    "latency_s": 1.564781733000018,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j04",
+    "raw_response": "```json\n{\n  \"company\": \"Initech\",\n  \"role\": \"Lead DevOps Engineer\",\n  \"years_experience_required\": 6\n}\n```",
+    "parsed": {
+      "company": "Initech",
+      "role": "Lead DevOps Engineer",
+      "years_experience_required": 6
+    },
+    "input_tokens": 73,
+    "output_tokens": 34,
+    "cost_usd": 3.1349999999999996e-05,
+    "latency_s": 1.1938297829999556,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j05",
+    "raw_response": "```json\n{\n  \"company\": \"Hooli\",\n  \"role\": \"Junior Frontend Developer\",\n  \"years_experience_required\": 0\n}\n```",
+    "parsed": {
+      "company": "Hooli",
+      "role": "Junior Frontend Developer",
+      "years_experience_required": 0
+    },
+    "input_tokens": 70,
+    "output_tokens": 34,
+    "cost_usd": 3.09e-05,
+    "latency_s": 1.474809748000098,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j06",
+    "raw_response": "```json\n{\n  \"company\": \"Pied Piper Inc.\",\n  \"role\": \"Senior ML Engineer\",\n  \"years_experience_required\": \"7+\"\n}\n```",
+    "parsed": {
+      "company": "Pied Piper Inc.",
+      "role": "Senior ML Engineer",
+      "years_experience_required": "7+"
+    },
+    "input_tokens": 73,
+    "output_tokens": 36,
+    "cost_usd": 3.255e-05,
+    "latency_s": 1.8235361749998447,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j07",
+    "raw_response": "```json\n{\n  \"company\": \"Soylent Industries\",\n  \"role\": \"Engineering Manager\",\n  \"years_experience_required\": 3\n}\n```",
+    "parsed": {
+      "company": "Soylent Industries",
+      "role": "Engineering Manager",
+      "years_experience_required": 3
+    },
+    "input_tokens": 71,
+    "output_tokens": 33,
+    "cost_usd": 3.045e-05,
+    "latency_s": 1.6630061240000487,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j08",
+    "raw_response": "```json\n{\n  \"company\": \"Wonka Confectionery Ltd.\",\n  \"role\": \"Senior UX Researcher\",\n  \"years_experience_required\": 5\n}\n```",
+    "parsed": {
+      "company": "Wonka Confectionery Ltd.",
+      "role": "Senior UX Researcher",
+      "years_experience_required": 5
+    },
+    "input_tokens": 65,
+    "output_tokens": 38,
+    "cost_usd": 3.255e-05,
+    "latency_s": 1.3929401349998898,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j09",
+    "raw_response": "```json\n{\n  \"company\": \"Stark Industries\",\n  \"role\": \"Cybersecurity Analyst\",\n  \"years_experience_required\": \"3-5 years\"\n}\n```",
+    "parsed": {
+      "company": "Stark Industries",
+      "role": "Cybersecurity Analyst",
+      "years_experience_required": "3-5 years"
+    },
+    "input_tokens": 69,
+    "output_tokens": 37,
+    "cost_usd": 3.255e-05,
+    "latency_s": 1.321761504000051,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "zero_shot",
+    "snippet_id": "j10",
+    "raw_response": "```json\n{\n  \"company\": \"Cyberdyne Systems\",\n  \"role\": \"AI/ML Research Scientist\",\n  \"years_experience_required\": \"not specified\"\n}\n```",
+    "parsed": {
+      "company": "Cyberdyne Systems",
+      "role": "AI/ML Research Scientist",
+      "years_experience_required": "not specified"
+    },
+    "input_tokens": 77,
+    "output_tokens": 38,
+    "cost_usd": 3.4349999999999995e-05,
+    "latency_s": 1.4353058220001458,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j01",
+    "raw_response": "{\"company\": \"Acme Corp\", \"role\": \"Senior Software Engineer\", \"years_experience_required\": 5}",
+    "parsed": {
+      "company": "Acme Corp",
+      "role": "Senior Software Engineer",
+      "years_experience_required": 5
+    },
+    "input_tokens": 314,
+    "output_tokens": 25,
+    "cost_usd": 6.209999999999999e-05,
+    "latency_s": 1.1565703890000805,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j02",
+    "raw_response": "{\"company\": \"Northwind Ltd\", \"role\": \"Data Analyst\", \"years_experience_required\": 2}",
+    "parsed": {
+      "company": "Northwind Ltd",
+      "role": "Data Analyst",
+      "years_experience_required": 2
+    },
+    "input_tokens": 314,
+    "output_tokens": 24,
+    "cost_usd": 6.15e-05,
+    "latency_s": 1.0744844260000264,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j03",
+    "raw_response": "{\"company\": \"Globex International\", \"role\": \"Product Manager - Growth\", \"years_experience_required\": 4}",
+    "parsed": {
+      "company": "Globex International",
+      "role": "Product Manager - Growth",
+      "years_experience_required": 4
+    },
+    "input_tokens": 319,
+    "output_tokens": 26,
+    "cost_usd": 6.345e-05,
+    "latency_s": 1.196807822999972,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j04",
+    "raw_response": "{\"company\": \"Initech\", \"role\": \"Lead DevOps Engineer\", \"years_experience_required\": 6}",
+    "parsed": {
+      "company": "Initech",
+      "role": "Lead DevOps Engineer",
+      "years_experience_required": 6
+    },
+    "input_tokens": 320,
+    "output_tokens": 25,
+    "cost_usd": 6.3e-05,
+    "latency_s": 1.1095652069998323,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j05",
+    "raw_response": "{\"company\": \"Hooli\", \"role\": \"Junior Frontend Developer\", \"years_experience_required\": 0}",
+    "parsed": {
+      "company": "Hooli",
+      "role": "Junior Frontend Developer",
+      "years_experience_required": 0
+    },
+    "input_tokens": 317,
+    "output_tokens": 25,
+    "cost_usd": 6.255e-05,
+    "latency_s": 1.2310917530001007,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j06",
+    "raw_response": "{\"company\": \"Pied Piper Inc.\", \"role\": \"Senior ML Engineer\", \"years_experience_required\": 7}",
+    "parsed": {
+      "company": "Pied Piper Inc.",
+      "role": "Senior ML Engineer",
+      "years_experience_required": 7
+    },
+    "input_tokens": 320,
+    "output_tokens": 26,
+    "cost_usd": 6.36e-05,
+    "latency_s": 0.9856685799998104,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j07",
+    "raw_response": "{\"company\": \"Soylent Industries\", \"role\": \"Engineering Manager\", \"years_experience_required\": 3}",
+    "parsed": {
+      "company": "Soylent Industries",
+      "role": "Engineering Manager",
+      "years_experience_required": 3
+    },
+    "input_tokens": 318,
+    "output_tokens": 24,
+    "cost_usd": 6.21e-05,
+    "latency_s": 0.9466098389998479,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j08",
+    "raw_response": "{\"company\": \"Wonka Confectionery Ltd\", \"role\": \"Senior UX Researcher\", \"years_experience_required\": 5}",
+    "parsed": {
+      "company": "Wonka Confectionery Ltd",
+      "role": "Senior UX Researcher",
+      "years_experience_required": 5
+    },
+    "input_tokens": 312,
+    "output_tokens": 29,
+    "cost_usd": 6.42e-05,
+    "latency_s": 1.3346240789999229,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j09",
+    "raw_response": "{\"company\": \"Stark Industries\", \"role\": \"Cybersecurity Analyst\", \"years_experience_required\": \"3-5\"}",
+    "parsed": {
+      "company": "Stark Industries",
+      "role": "Cybersecurity Analyst",
+      "years_experience_required": "3-5"
+    },
+    "input_tokens": 316,
+    "output_tokens": 27,
+    "cost_usd": 6.36e-05,
+    "latency_s": 0.9892483099999936,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 3
+  },
+  {
+    "strategy": "few_shot",
+    "snippet_id": "j10",
+    "raw_response": "{\"company\": \"Cyberdyne Systems\", \"role\": \"AI/ML Research Scientist\", \"years_experience_required\": null}",
+    "parsed": {
+      "company": "Cyberdyne Systems",
+      "role": "AI/ML Research Scientist",
+      "years_experience_required": null
+    },
+    "input_tokens": 324,
+    "output_tokens": 27,
+    "cost_usd": 6.48e-05,
+    "latency_s": 1.2268245199998091,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j01",
+    "raw_response": "{\n  \"company\": \"Acme Corp\",\n  \"role\": \"Software Engineer\",\n  \"years_experience_required\": 5\n}",
+    "parsed": {
+      "company": "Acme Corp",
+      "role": "Software Engineer",
+      "years_experience_required": 5
+    },
+    "input_tokens": 254,
+    "output_tokens": 29,
+    "cost_usd": 5.5499999999999994e-05,
+    "latency_s": 1.2312717930001327,
+    "error": null,
+    "accuracy": 2,
+    "parse_success": true,
+    "llm_judge_score": 3
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j02",
+    "raw_response": "{\n  \"company\": \"Northwind Ltd.\",\n  \"role\": \"Data Analyst\",\n  \"years_experience_required\": 2\n}",
+    "parsed": {
+      "company": "Northwind Ltd.",
+      "role": "Data Analyst",
+      "years_experience_required": 2
+    },
+    "input_tokens": 254,
+    "output_tokens": 29,
+    "cost_usd": 5.5499999999999994e-05,
+    "latency_s": 1.251385910999943,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j03",
+    "raw_response": "{\n  \"company\": \"Globex International\",\n  \"role\": \"Product Manager - Growth\",\n  \"years_experience_required\": 4\n}",
+    "parsed": {
+      "company": "Globex International",
+      "role": "Product Manager - Growth",
+      "years_experience_required": 4
+    },
+    "input_tokens": 259,
+    "output_tokens": 31,
+    "cost_usd": 5.7449999999999994e-05,
+    "latency_s": 1.3528308649999872,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j04",
+    "raw_response": "{\n  \"company\": \"Initech\",\n  \"role\": \"Lead DevOps Engineer\",\n  \"years_experience_required\": 6\n}",
+    "parsed": {
+      "company": "Initech",
+      "role": "Lead DevOps Engineer",
+      "years_experience_required": 6
+    },
+    "input_tokens": 260,
+    "output_tokens": 30,
+    "cost_usd": 5.7e-05,
+    "latency_s": 1.0700841269999728,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j05",
+    "raw_response": "{\n  \"company\": \"Hooli\",\n  \"role\": \"Frontend Developer\",\n  \"years_experience_required\": 0\n}",
+    "parsed": {
+      "company": "Hooli",
+      "role": "Frontend Developer",
+      "years_experience_required": 0
+    },
+    "input_tokens": 257,
+    "output_tokens": 28,
+    "cost_usd": 5.534999999999999e-05,
+    "latency_s": 1.1767191789999742,
+    "error": null,
+    "accuracy": 2,
+    "parse_success": true,
+    "llm_judge_score": 3
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j06",
+    "raw_response": "{\n  \"company\": \"Pied Piper Inc.\",\n  \"role\": \"ML Engineer\",\n  \"years_experience_required\": 7\n}",
+    "parsed": {
+      "company": "Pied Piper Inc.",
+      "role": "ML Engineer",
+      "years_experience_required": 7
+    },
+    "input_tokens": 260,
+    "output_tokens": 30,
+    "cost_usd": 5.7e-05,
+    "latency_s": 1.3174307729998418,
+    "error": null,
+    "accuracy": 2,
+    "parse_success": true,
+    "llm_judge_score": 3
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j07",
+    "raw_response": "{\n  \"company\": \"Soylent Industries\",\n  \"role\": \"Engineering Manager\",\n  \"years_experience_required\": 3\n}",
+    "parsed": {
+      "company": "Soylent Industries",
+      "role": "Engineering Manager",
+      "years_experience_required": 3
+    },
+    "input_tokens": 258,
+    "output_tokens": 29,
+    "cost_usd": 5.6099999999999995e-05,
+    "latency_s": 1.103449092999881,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j08",
+    "raw_response": "{\n  \"company\": \"Wonka Confectionery Ltd.\",\n  \"role\": \"UX Researcher\",\n  \"years_experience_required\": 5\n}",
+    "parsed": {
+      "company": "Wonka Confectionery Ltd.",
+      "role": "UX Researcher",
+      "years_experience_required": 5
+    },
+    "input_tokens": 252,
+    "output_tokens": 33,
+    "cost_usd": 5.76e-05,
+    "latency_s": 1.146424290999903,
+    "error": null,
+    "accuracy": 2,
+    "parse_success": true,
+    "llm_judge_score": 3
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j09",
+    "raw_response": "{\n  \"company\": \"Stark Industries\",\n  \"role\": \"Cybersecurity Analyst\",\n  \"years_experience_required\": 3\n}",
+    "parsed": {
+      "company": "Stark Industries",
+      "role": "Cybersecurity Analyst",
+      "years_experience_required": 3
+    },
+    "input_tokens": 256,
+    "output_tokens": 30,
+    "cost_usd": 5.64e-05,
+    "latency_s": 1.1647384689999853,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "structured",
+    "snippet_id": "j10",
+    "raw_response": "{\n  \"company\": \"Cyberdyne Systems\",\n  \"role\": \"AI/ML Research Scientist\",\n  \"years_experience_required\": null\n}",
+    "parsed": {
+      "company": "Cyberdyne Systems",
+      "role": "AI/ML Research Scientist",
+      "years_experience_required": null
+    },
+    "input_tokens": 264,
+    "output_tokens": 32,
+    "cost_usd": 5.88e-05,
+    "latency_s": 1.4140008919998763,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j01",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet starts with \"Acme Corp is hiring,\" which indicates that \"Acme Corp\" is the company.\n\n2. **Identify the Role**: The snippet mentions \"Senior Software Engineer,\" which is the job title or role being offered.\n\n3. **Identify Years of Experience Required**: The snippet states, \"The ideal candidate has 5+ years of backend development experience.\" This indicates that the minimum years of experience required is 5 years.\n\nNow, let's compile this information into a JSON object:\n\n```json\n{\n  \"company\": \"Acme Corp\",\n  \"role\": \"Senior Software Engineer\",\n  \"years_experience_required\": 5\n}\n```",
+    "parsed": {
+      "company": "Acme Corp",
+      "role": "Senior Software Engineer",
+      "years_experience_required": 5
+    },
+    "input_tokens": 123,
+    "output_tokens": 155,
+    "cost_usd": 0.00011145,
+    "latency_s": 2.653405539000005,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j02",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet mentions \"Northwind Ltd.\" as the organization looking for a Data Analyst. Therefore, the company is Northwind Ltd.\n\n2. **Identify the Role**: The role being advertised is \"Data Analyst,\" which is explicitly stated at the beginning of the snippet.\n\n3. **Identify Years of Experience Required**: The snippet states \"2 years minimum experience preferred.\" This indicates that the minimum years of experience required for the role is 2 years.\n\nNow, compiling this information into a JSON object:\n\n```json\n{\n  \"company\": \"Northwind Ltd.\",\n  \"role\": \"Data Analyst\",\n  \"years_experience_required\": 2\n}\n```",
+    "parsed": {
+      "company": "Northwind Ltd.",
+      "role": "Data Analyst",
+      "years_experience_required": 2
+    },
+    "input_tokens": 123,
+    "output_tokens": 153,
+    "cost_usd": 0.00011025,
+    "latency_s": 2.537091329999839,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j03",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet mentions \"Globex International,\" which is the name of the company.\n\n2. **Identify the Role**: The role is specified as \"Product Manager - Growth.\"\n\n3. **Find Years of Experience Required**: The snippet states, \"We're looking for someone with at least 4 years of product management experience in B2C contexts.\" This indicates that the minimum years of experience required is 4 years.\n\nNow, compiling this information into a JSON object:\n\n```json\n{\n  \"company\": \"Globex International\",\n  \"role\": \"Product Manager - Growth\",\n  \"years_experience_required\": 4\n}\n```",
+    "parsed": {
+      "company": "Globex International",
+      "role": "Product Manager - Growth",
+      "years_experience_required": 4
+    },
+    "input_tokens": 128,
+    "output_tokens": 148,
+    "cost_usd": 0.000108,
+    "latency_s": 2.4065586419999363,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j04",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet mentions \"Initech\" as the company name.\n  \n2. **Identify the Role**: The role is specified as \"Lead DevOps Engineer\".\n\n3. **Find Years of Experience Required**: The snippet states \"Around 6 years of hands-on infrastructure work expected\". This indicates that the minimum years of experience required for this role is 6 years.\n\nNow, compiling this information into a JSON object:\n\n```json\n{\n  \"company\": \"Initech\",\n  \"role\": \"Lead DevOps Engineer\",\n  \"years_experience_required\": 6\n}\n```",
+    "parsed": {
+      "company": "Initech",
+      "role": "Lead DevOps Engineer",
+      "years_experience_required": 6
+    },
+    "input_tokens": 129,
+    "output_tokens": 137,
+    "cost_usd": 0.00010154999999999999,
+    "latency_s": 2.833607981000114,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j05",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet starts with \"Hooli is looking for...\", which indicates that Hooli is the company.\n\n2. **Identify the Role**: The role is specified as \"Junior Frontend Developer\".\n\n3. **Determine Years of Experience Required**: The snippet states \"Fresh grads welcome \u2014 no prior experience required.\" This indicates that there is no minimum experience required for this role, which implies that the minimum years of experience required is 0.\n\nNow, let's compile this information into a JSON object:\n\n```json\n{\n  \"company\": \"Hooli\",\n  \"role\": \"Junior Frontend Developer\",\n  \"years_experience_required\": 0\n}\n```",
+    "parsed": {
+      "company": "Hooli",
+      "role": "Junior Frontend Developer",
+      "years_experience_required": 0
+    },
+    "input_tokens": 126,
+    "output_tokens": 152,
+    "cost_usd": 0.00011009999999999999,
+    "latency_s": 3.0809838879999916,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j06",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet mentions \"Pied Piper Inc.\" which is clearly the name of the company.\n\n2. **Identify the Role**: The job title is \"Senior ML Engineer\" as stated in the snippet.\n\n3. **Find Years of Experience Required**: The snippet states, \"We typically look for 7+ years in production ML and distributed systems.\" This indicates that the typical requirement is for candidates to have at least 7 years of experience. However, it also mentions that \"exceptional candidates with less are welcome,\" which suggests that while 7 years is the standard, candidates with less experience may still be considered if they are exceptional.\n\n4. **Determine Minimum Experience**: Based on the information provided, the minimum experience required can be interpreted as 7 years, since that is the standard expectation.\n\nNow, compiling this information into a JSON object:\n\n```json\n{\n  \"company\": \"Pied Piper Inc.\",\n  \"role\": \"Senior ML Engineer\",\n  \"years_experience_required\": 7\n}\n```",
+    "parsed": {
+      "company": "Pied Piper Inc.",
+      "role": "Senior ML Engineer",
+      "years_experience_required": 7
+    },
+    "input_tokens": 129,
+    "output_tokens": 226,
+    "cost_usd": 0.00015495,
+    "latency_s": 2.89447473600012,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j07",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet mentions \"Soylent Industries\" as the company name.\n\n2. **Identify the Role**: The role is clearly stated as \"Engineering Manager\".\n\n3. **Find Years of Experience Required**: The snippet mentions \"About three years leading engineering teams, plus a solid IC background before that.\" This indicates that the minimum experience required is three years of leading engineering teams. The phrase \"plus a solid IC background before that\" suggests additional experience is preferred but does not specify a minimum number of years for the IC background.\n\nBased on this analysis, the minimum years of experience required for the role is three years.\n\nNow, let's format this information into a JSON object:\n\n```json\n{\n  \"company\": \"Soylent Industries\",\n  \"role\": \"Engineering Manager\",\n  \"years_experience_required\": 3\n}\n```",
+    "parsed": {
+      "company": "Soylent Industries",
+      "role": "Engineering Manager",
+      "years_experience_required": 3
+    },
+    "input_tokens": 127,
+    "output_tokens": 186,
+    "cost_usd": 0.00013064999999999998,
+    "latency_s": 3.1926656639998328,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j08",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The company is mentioned at the beginning of the snippet. It states \"Senior UX Researcher at Wonka Confectionery Ltd.\" Therefore, the company is **Wonka Confectionery Ltd.**.\n\n2. **Identify the Role**: The role is also mentioned at the beginning of the snippet. It states \"Senior UX Researcher\". Thus, the role is **Senior UX Researcher**.\n\n3. **Find Years of Experience Required**: The snippet mentions \"Five years of UX research experience or equivalent portfolio required.\" This clearly indicates that the minimum years of experience required for this role is **five years**.\n\nNow, compiling all the information into a JSON object:\n\n```json\n{\n  \"company\": \"Wonka Confectionery Ltd.\",\n  \"role\": \"Senior UX Researcher\",\n  \"years_experience_required\": 5\n}\n```",
+    "parsed": {
+      "company": "Wonka Confectionery Ltd.",
+      "role": "Senior UX Researcher",
+      "years_experience_required": 5
+    },
+    "input_tokens": 121,
+    "output_tokens": 193,
+    "cost_usd": 0.00013395,
+    "latency_s": 2.4927065720000883,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j09",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet starts with \"Stark Industries\", which indicates that this is the company offering the job.\n\n2. **Identify the Role**: The next part of the snippet mentions \"Cybersecurity Analyst (mid-level)\", which indicates the job title or role being offered.\n\n3. **Find Years of Experience Required**: The snippet states \"Three to five years in a SOC environment or equivalent.\" This indicates that the required experience is between three and five years. The minimum experience required is three years.\n\nNow, let's compile this information into a JSON object:\n\n```json\n{\n  \"company\": \"Stark Industries\",\n  \"role\": \"Cybersecurity Analyst\",\n  \"years_experience_required\": 3\n}\n```",
+    "parsed": {
+      "company": "Stark Industries",
+      "role": "Cybersecurity Analyst",
+      "years_experience_required": 3
+    },
+    "input_tokens": 125,
+    "output_tokens": 163,
+    "cost_usd": 0.00011654999999999999,
+    "latency_s": 2.883258031999958,
+    "error": null,
+    "accuracy": 3,
+    "parse_success": true,
+    "llm_judge_score": 4
+  },
+  {
+    "strategy": "cot",
+    "snippet_id": "j10",
+    "raw_response": "Let's break down the job posting snippet step by step:\n\n1. **Identify the Company**: The snippet starts with \"Cyberdyne Systems is hiring,\" which indicates that the company is Cyberdyne Systems.\n\n2. **Identify the Role**: The role is specified as \"AI/ML Research Scientist.\"\n\n3. **Determine Years of Experience Required**: The snippet states, \"We don't list a specific years requirement \u2014 we hire on demonstrated impact.\" This implies that there is no minimum years of experience explicitly stated. Since they hire based on demonstrated impact rather than a specific number of years, we can interpret this as not having a defined minimum requirement.\n\nNow, let's summarize the findings:\n\n- Company: Cyberdyne Systems\n- Role: AI/ML Research Scientist\n- Years of Experience Required: None specified (interpreted as 0 years since there is no minimum requirement).\n\nNow, I will format this information into a JSON object:\n\n```json\n{\n  \"company\": \"Cyberdyne Systems\",\n  \"role\": \"AI/ML Research Scientist\",\n  \"years_experience_required\": 0\n}\n```",
+    "parsed": {
+      "company": "Cyberdyne Systems",
+      "role": "AI/ML Research Scientist",
+      "years_experience_required": 0
+    },
+    "input_tokens": 133,
+    "output_tokens": 226,
+    "cost_usd": 0.00015554999999999999,
+    "latency_s": 4.043739632000097,
+    "error": null,
+    "accuracy": 2,
+    "parse_success": true,
+    "llm_judge_score": 2
+  }
+]

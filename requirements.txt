@@ -1,0 +1,32 @@
+The program uses two third-party packages, plus several standard-library modules that come with Python.
+
+## Third-party packages (need installing)
+
+| Package | Used for | Install |
+|---|---|---|
+| `openai` | `AsyncOpenAI` client for the extraction and judge API calls | `pip install openai` |
+| `pandas` | Building the results DataFrame and the summary table (`groupby`, `agg`, `pivot`) | `pip install pandas` |
+
+Install both with:
+
+```bash
+pip install openai pandas
+```
+
+The notebook also needs **Jupyter** (or JupyterLab, VS Code, etc.) to run, because it uses top-level `await`. 
+
+## Standard library (no install needed)
+
+| Module | Used for |
+|---|---|
+| `asyncio` | Running the 40 calls concurrently (`gather`, `Semaphore`) |
+| `json` | Reading `.jsonl` files, parsing model output, saving `mp1_results.json` |
+| `re` | Pulling the first integer out of years values like `"5+"` |
+| `os` | Checking that `OPENAI_API_KEY` is set |
+| `time` | Timing each call with `perf_counter` |
+| `pathlib` (`Path`) | Locating the data folder and writing output files |
+
+## Other requirements
+
+- **Python 3.10 or newer.** The code uses type hints like `dict | None` and `list[dict]`, which need 3.10+. 
+- **An OpenAI API key** set as the `OPENAI_API_KEY` environment variable.
